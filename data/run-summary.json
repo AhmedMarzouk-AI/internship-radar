@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-12-24T09:11:30+00:00",
+  "elapsed_s": 3.9,
+  "fetched": 1456,
+  "after_filter": 17,
+  "duplicates_merged": 0,
+  "shown": 17,
+  "new_this_run": 17,
+  "sources": [
+    {
+      "source": "remotive",
+      "ok": true,
+      "fetched": 12,
+      "skipped": false,
+      "note": "12 live postings on the board",
+      "elapsed_ms": 46
+    },
+    {
+      "source": "arbeitnow",
+      "ok": true,
+      "fetched": 1200,
+      "skipped": false,
+      "note": "4 pages",
+      "elapsed_ms": 805
+    },
+    {
+      "source": "adzuna",
+      "ok": false,
+      "fetched": 0,
+      "skipped": true,
+      "note": "no credentials: set ADZUNA_APP_ID and ADZUNA_APP_KEY (free key at https://developer.adzuna.com/)",
+      "elapsed_ms": 0
+    },
+    {
+      "source": "jobicy",
+      "ok": true,
+      "fetched": 184,
+      "skipped": false,
+      "note": "industries=data-science,engineering",
+      "elapsed_ms": 376
+    },
+    {
+      "source": "himalayas",
+      "ok": true,
+      "fetched": 60,
+      "skipped": false,
+      "note": "3 pages",
+      "elapsed_ms": 127
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+ "note": "Hand-labelled duplicate pairs used by `python -m internship_radar eval-dedupe`. Each pair is two postings; `same` says whether a human considers them the same job. Real postings come from a live run on 2026-12-24; the second posting in each positive pair is a realistic cross-board variant (board title suffix, legal company suffix, different URL).",
+ "pairs": [
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/63227616"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior (Remote)",
+    "company": "Imnoo AG GmbH",
+    "url": "https://example.invalid/1531213"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "AI  CAD CAM  IoT Engineer / Tinkerer CNC",
+    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/68929207"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "AI  CAD CAM  IoT Engineer / Tinkerer CNC",
+    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior (Remote)",
+    "company": "Imnoo AG GmbH",
+    "url": "https://example.invalid/44920492"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Junior Business Data Analyst",
+    "title": "Junior Business Data Analyst",
+    "company": "Cefetra Group BV",
+    "url": "https://example.invalid/9321187"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Junior Business Data Analyst (Remote)",
+    "title": "Junior Business Data Analyst (Remote)",
+    "company": "Cefetra Group BV GmbH",
+    "url": "https://example.invalid/58325916"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "remotive",
+    "source_id": "Full-Stack Developer",
+    "title": "Full-Stack Developer",
+    "company": "Fluence International, Inc.",
+    "url": "https://example.invalid/49431448"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Full-Stack Developer (Remote)",
+    "title": "Full-Stack Developer (Remote)",
+    "company": "Fluence International, Inc. GmbH",
+    "url": "https://example.invalid/69475901"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "jobicy",
+    "source_id": "SAR Image Annotation Consultant",
+    "title": "SAR Image Annotation Consultant",
+    "company": "ICEYE",
+    "url": "https://example.invalid/1494785"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "SAR Image Annotation Consultant (Remote)",
+    "title": "SAR Image Annotation Consultant (Remote)",
+    "company": "ICEYE GmbH",
+    "url": "https://example.invalid/32812375"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "jobicy",
+    "source_id": "Data Analytics & Revenue Reporting Speci",
+    "title": "Data Analytics & Revenue Reporting Specialist",
+    "company": "LevelUp",
+    "url": "https://example.invalid/38163482"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Data Analytics & Revenue Reporting Speci",
+    "title": "Data Analytics & Revenue Reporting Specialist (Remote)",
+    "company": "LevelUp GmbH",
+    "url": "https://example.invalid/5949202"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "jobicy",
+    "source_id": "Customer Insights Data Analyst (Permanen",
+    "title": "Customer Insights Data Analyst (Permanent work from home)",
+    "company": "Lightspeed Commerce",
+    "url": "https://example.invalid/54389893"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Customer Insights Data Analyst (Permanen",
+    "title": "Customer Insights Data Analyst (Permanent work from home) (Remote)",
+    "company": "Lightspeed Commerce GmbH",
+    "url": "https://example.invalid/40759114"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "AI Engineer (m/w/d)",
+    "title": "AI Engineer (m/w/d)",
+    "company": "Natuvion GmbH",
+    "url": "https://example.invalid/35596503"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "AI Engineer (m/w/d) (Remote)",
+    "title": "AI Engineer (m/w/d) (Remote)",
+    "company": "Natuvion GmbH GmbH",
+    "url": "https://example.invalid/63407881"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "AI Research Engineer - Applied AI",
+    "title": "AI Research Engineer - Applied AI",
+    "company": "Vesoma",
+    "url": "https://example.invalid/77226290"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "AI Research Engineer - Applied AI (Remot",
+    "title": "AI Research Engineer - Applied AI (Remote)",
+    "company": "Vesoma GmbH",
+    "url": "https://example.invalid/16319689"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "jobicy",
+    "source_id": "CX Insights Analyst",
+    "title": "CX Insights Analyst",
+    "company": "Instructure",
+    "url": "https://example.invalid/63300919"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "CX Insights Analyst (Remote)",
+    "title": "CX Insights Analyst (Remote)",
+    "company": "Instructure GmbH",
+    "url": "https://example.invalid/94617097"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "jobicy",
+    "source_id": "Distributed Systems Testing Software Eng",
+    "title": "Distributed Systems Testing Software Engineer, Python / Go",
+    "company": "Canonical",
+    "url": "https://example.invalid/20939151"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Distributed Systems Testing Software Eng",
+    "title": "Distributed Systems Testing Software Engineer, Python / Go (Remote)",
+    "company": "Canonical GmbH",
+    "url": "https://example.invalid/21870881"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Analytics Engineer",
+    "title": "Analytics Engineer",
+    "company": "Eichholtz",
+    "url": "https://example.invalid/60965935"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Analytics Engineer (Remote)",
+    "title": "Analytics Engineer (Remote)",
+    "company": "Eichholtz GmbH",
+    "url": "https://example.invalid/71834076"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/63227616"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "AI  CAD CAM  IoT Engineer / Tinkerer CNC",
+    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/68929207"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "AI  CAD CAM  IoT Engineer / Tinkerer CNC",
+    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/68929207"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "Junior Business Data Analyst",
+    "title": "Junior Business Data Analyst",
+    "company": "Cefetra Group BV",
+    "url": "https://example.invalid/9321187"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Junior Business Data Analyst",
+    "title": "Junior Business Data Analyst",
+    "company": "Cefetra Group BV",
+    "url": "https://example.invalid/9321187"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "Full-Stack Developer",
+    "title": "Full-Stack Developer",
+    "company": "Fluence International, Inc.",
+    "url": "https://example.invalid/49431448"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "remotive",
+    "source_id": "Full-Stack Developer",
+    "title": "Full-Stack Developer",
+    "company": "Fluence International, Inc.",
+    "url": "https://example.invalid/49431448"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "SAR Image Annotation Consultant",
+    "title": "SAR Image Annotation Consultant",
+    "company": "ICEYE",
+    "url": "https://example.invalid/1494785"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "jobicy",
+    "source_id": "SAR Image Annotation Consultant",
+    "title": "SAR Image Annotation Consultant",
+    "company": "ICEYE",
+    "url": "https://example.invalid/1494785"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "Data Analytics & Revenue Reporting Speci",
+    "title": "Data Analytics & Revenue Reporting Specialist",
+    "company": "LevelUp",
+    "url": "https://example.invalid/38163482"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "jobicy",
+    "source_id": "Data Analytics & Revenue Reporting Speci",
+    "title": "Data Analytics & Revenue Reporting Specialist",
+    "company": "LevelUp",
+    "url": "https://example.invalid/38163482"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "Customer Insights Data Analyst (Permanen",
+    "title": "Customer Insights Data Analyst (Permanent work from home)",
+    "company": "Lightspeed Commerce",
+    "url": "https://example.invalid/54389893"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "jobicy",
+    "source_id": "Customer Insights Data Analyst (Permanen",
+    "title": "Customer Insights Data Analyst (Permanent work from home)",
+    "company": "Lightspeed Commerce",
+    "url": "https://example.invalid/54389893"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "AI Engineer (m/w/d)",
+    "title": "AI Engineer (m/w/d)",
+    "company": "Natuvion GmbH",
+    "url": "https://example.invalid/35596503"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "AI Engineer (m/w/d)",
+    "title": "AI Engineer (m/w/d)",
+    "company": "Natuvion GmbH",
+    "url": "https://example.invalid/35596503"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "AI Research Engineer - Applied AI",
+    "title": "AI Research Engineer - Applied AI",
+    "company": "Vesoma",
+    "url": "https://example.invalid/77226290"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "AI Research Engineer - Applied AI",
+    "title": "AI Research Engineer - Applied AI",
+    "company": "Vesoma",
+    "url": "https://example.invalid/77226290"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "CX Insights Analyst",
+    "title": "CX Insights Analyst",
+    "company": "Instructure",
+    "url": "https://example.invalid/63300919"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "jobicy",
+    "source_id": "CX Insights Analyst",
+    "title": "CX Insights Analyst",
+    "company": "Instructure",
+    "url": "https://example.invalid/63300919"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "Distributed Systems Testing Software Eng",
+    "title": "Distributed Systems Testing Software Engineer, Python / Go",
+    "company": "Canonical",
+    "url": "https://example.invalid/20939151"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "jobicy",
+    "source_id": "Distributed Systems Testing Software Eng",
+    "title": "Distributed Systems Testing Software Engineer, Python / Go",
+    "company": "Canonical",
+    "url": "https://example.invalid/20939151"
+   },
+   "b": {
+    "source": "jobicy",
+    "source_id": "Analytics Engineer",
+    "title": "Analytics Engineer",
+    "company": "Eichholtz",
+    "url": "https://example.invalid/60965935"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/63227616"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Senior Payroll Manager",
+    "title": "Senior Payroll Manager",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/28725724"
+   }
+  },
+  {
+   "same": false,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/63227616"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+    "company": "Zephyr Quantum Labs",
+    "url": "https://example.invalid/6717211"
+   }
+  },
+  {
+   "same": true,
+   "a": {
+    "source": "arbeitnow",
+    "source_id": "Machine Learning / Computer Graphics Eng",
+    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+    "company": "Imnoo AG",
+    "url": "https://example.invalid/63227616"
+   },
+   "b": {
+    "source": "arbeitnow",
+    "source_id": "MACHINE  LEARNING / COMPUTER GRAPHICS EN",
+    "title": "MACHINE  LEARNING / COMPUTER GRAPHICS ENGINEER (REMOTE PART/FULL TIME) - JUNIOR/MID/SENIOR",
+    "company": "imnoo ag",
+    "url": "https://example.invalid/64637495"
+   }
+  }
+ ]
+}
