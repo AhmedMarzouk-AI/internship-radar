@@ -4,4 +4,5 @@ __pycache__/
 .venv/
 state/
 data/digest.json
+data/digest.html
 .env

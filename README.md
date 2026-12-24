@@ -4,7 +4,7 @@ Watches public job boards for AI/ML internships and early-career roles that some
 
 I built this because finding a paid AI/ML internship from Tanta means checking five job boards every morning and still missing things. This does the checking, drops what does not fit, removes the same job listed twice, and ranks what is left.
 
-- **Fetching** from five public APIs, no scraping. Two need no key at all, one needs a free key, and the tool runs fine without it.
+- **Fetching** from five public APIs, no scraping. Four need no key at all; Adzuna needs a free one and the tool runs fine without it.
 - **Filtering** on role, seniority, location and pay, with the rules in one readable file (`internship_radar/filters.py`).
 - **Deduplication** across boards with fuzzy title and company matching, so the same job from two boards shows up once.
 - **Output** as a scored Markdown digest, a standalone HTML page, and JSON, from a CLI.
@@ -37,7 +37,7 @@ internship-radar 1.0.0 - fetching remotive, arbeitnow, adzuna, jobicy, himalayas
 | 6 | 69 | AI Research Engineer - Applied AI | Vesoma | Munich | not stated | 2 days ago | arbeitnow |
 | 7 | 52 | Distributed Systems Testing Software Engineer, Python / Go | Canonical | Anywhere | paid (source says so) | 2 days ago | jobicy |
 
-The full run is in `data/digest.md` and `data/digest.html`, both committed, so you can see exactly what it produced without running anything.
+The full run is committed as `data/digest.md`, which GitHub renders below, so you can see exactly what it produced without running anything. The HTML page is generated on every run and is not committed, which keeps the repository's language label on Python rather than HTML.
 
 ## Sources, and what each one did
 
