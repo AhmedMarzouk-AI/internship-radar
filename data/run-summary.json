@@ -1,11 +1,11 @@
 {
-  "started_at": "2027-01-01T14:48:57+00:00",
-  "elapsed_s": 4.9,
-  "fetched": 1388,
-  "after_filter": 23,
-  "duplicates_merged": 3,
-  "shown": 20,
-  "new_this_run": 20,
+  "started_at": "2027-01-02T13:25:53+00:00",
+  "elapsed_s": 3.8,
+  "fetched": 1390,
+  "after_filter": 16,
+  "duplicates_merged": 1,
+  "shown": 15,
+  "new_this_run": 15,
   "sources": [
     {
       "source": "remotive",
@@ -13,7 +13,7 @@
       "fetched": 9,
       "skipped": false,
       "note": "9 live postings on the board",
-      "elapsed_ms": 112
+      "elapsed_ms": 90
     },
     {
       "source": "arbeitnow",
@@ -21,7 +21,7 @@
       "fetched": 1147,
       "skipped": false,
       "note": "4 pages",
-      "elapsed_ms": 886
+      "elapsed_ms": 810
     },
     {
       "source": "adzuna",
@@ -34,10 +34,10 @@
     {
       "source": "jobicy",
       "ok": true,
-      "fetched": 172,
+      "fetched": 174,
       "skipped": false,
       "note": "industries=data-science,engineering",
-      "elapsed_ms": 558
+      "elapsed_ms": 392
     },
     {
       "source": "himalayas",
@@ -45,7 +45,7 @@
       "fetched": 60,
       "skipped": false,
       "note": "3 pages",
-      "elapsed_ms": 196
+      "elapsed_ms": 232
     }
   ]
 }
